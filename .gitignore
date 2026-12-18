@@ -1,0 +1,44 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Anaconda local files
+anaconda_projects/
+
+# Generated ETL logs
+*.log
+
+# Generated processed datasets
+data/processed/*
+
+# Temporary files
+*.tmp
+*.bak
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+.idea/
+
+# Raw datasets (download separately)
+data/raw/*
+
+# Jupyter and Anaconda metadata
+**/anaconda_projects/
